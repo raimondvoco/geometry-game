@@ -52,3 +52,26 @@ Under development.
 ## Author
 
 Raimond Tamm
+
+
+## Development Team
+
+| Name | GitHub username |
+|------|-----------------|
+| Raimond | raimondvoco |
+| Karl | KarlAkselgit |
+| Kaur | raimondvoco |
+
+## Development Workflow
+
+1. Create a GitHub Issue.
+2. Assign a developer.
+3. Create a feature branch.
+4. Implement the functionality.
+5. Test the changes.
+6. Create a Pull Request.
+7. Send a cute anime girl picture to bribe the owner.
+8. Perform Code Review.
+9. Verify CI results.
+10. Owner send a cute anime girl in response, dependant on the emotion of the anime girl, your update will get pushed.
+11. Merge into main.
