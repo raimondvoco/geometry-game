@@ -1,0 +1,17 @@
+git switch main
+#Lülitub kohalikule main-harule. Sellest saab uue haru lähtepunkt.
+
+git switch -c my-feature
+#Loob uue haru nimega my-feature ja lülitub kohe sellele. Valik -c tähendab „loo haru“.
+
+git add geometry.py
+#Valib faili geometry.py praeguse versiooni järgmise commit’i jaoks.
+
+git commit -m "Add geometry classes"
+#Salvestab valitud muudatused aktiivsele harule. Valiku -m järel kirjutad commit’i kirjelduse.
+
+git push -u origin my-feature
+#Laadib haru my-feature koos commit’idega GitHubi. Sinu kloonis tähistab origin sõbra repositooriumi. Valik -u seob kohaliku haru GitHubi haruga, nii et järgmine kord piisab käsust git push.
+
+git switch add-geometry
+#Lülitub olemasolevale add-geometry harule, kus geometry.py on juba commit’itud.
