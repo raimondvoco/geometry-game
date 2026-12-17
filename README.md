@@ -45,6 +45,13 @@ Install dependencies:
 
     python main.py
 
+## Running tests
+
+Unit tests are located in the 'tests' directory. To run all tests, execute the following command from the project root directory:
+
+'''python -m unittest discover -s tests -v
+'''
+
 ## Project status
 
 Under development.
